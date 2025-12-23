@@ -56,7 +56,9 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b4f5bb71-d4dd-4706-93f8-0c158358acc7" name="Changes" comment="add: testa" />
+    <list default="true" id="b4f5bb71-d4dd-4706-93f8-0c158358acc7" name="Changes" comment="add: testa">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -100,7 +102,7 @@
 }</component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
-    "url": "https://github.com/sancill/test3.git",
+    "url": "https://github.com/sancill/test2.git",
     "accountId": "d40257db-4d5e-4778-a15c-9b5aee38a279"
   }
 }]]></component>
@@ -130,7 +132,7 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "com.google.services.firebase.aqiPopupShown": "true",
-    "git-widget-placeholder": "ae8e1880",
+    "git-widget-placeholder": "53ed525a",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/Sandi/AndroidStudioProjects/Latihan2/app/src/main/res/drawable",
     "project.structure.last.edited": "Modules",
@@ -243,7 +245,15 @@
       <option name="project" value="LOCAL" />
       <updated>1766486985559</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="add: testa">
+      <option name="closed" value="true" />
+      <created>1766490475011</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1766490475011</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -255,6 +265,17 @@
               <option name="CUSTOM_BOOLEAN_PROPERTIES">
                 <map>
                   <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/main" />
+                      </list>
+                    </value>
+                  </entry>
                 </map>
               </option>
             </State>
